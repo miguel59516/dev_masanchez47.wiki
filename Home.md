@@ -1,0 +1,1 @@
+Se va a usar html, css y un poco de Java script, se evitara el uso de frameworks 
